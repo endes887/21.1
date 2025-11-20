@@ -1,0 +1,63 @@
+.menu{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 1rem;
+	background-color: #9c9a9a;
+	color: white;
+	box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+	border-bottom: 4px solid #030ffc;
+
+}
+.menu-link:hover{background-color: #0a0a0a;
+}
+
+.menu-link{
+	color: white;
+	font-weight: 600;
+	padding: 0.5rem 1rem;
+	border-radius: 0.5rem;
+	text-decoration: none;
+
+}
+
+a{ color: white; }
+
+nav a{
+	text-decoration: none;
+	position: sticky;
+	}
+
+html{
+	background-image: url("../img/PlayerUnknown's_Battlegrounds_Mobile.jpg");
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center;
+	}
+
+body{
+	width: 80%;
+	height: 2000px;
+	margin: auto;
+}
+.fon{
+	padding: 15px;
+	border-radius: 10px;
+	background-color: #6b4425;
+	text-align: left;
+	box-decoration-break: clone;
+	width: 15%;
+}
+h1{
+	text-align: center;
+	
+	}
+
+.menu2{
+	display: flex;
+	align-items: baseline;
+	justify-content: flex-end;
+	padding: 1rem;
+	color: white;
+		
+}
